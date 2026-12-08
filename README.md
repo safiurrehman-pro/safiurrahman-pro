@@ -20,8 +20,8 @@
 ---
 
 ### Connect
-- **Portfolio:** [safiurrahman.pro](https://safiurrahman.pro)
-- **GitHub:** [github.com/safiurrahman-pro](https://github.com/safiurrahman-pro)
-- **Email:** `safiurrahman.pro@gmail.com`
+- **Portfolio:** [safiurrehman.pro](https://safiurrehman.pro)
+- **GitHub:** [github.com/safiurrehman-pro](https://github.com/safiurrehman-pro)
+- **Email:** `safiurrehman.pro@gmail.com`
 
 > *Always learning, testing, and refining—one commit and one concept at a time.*
