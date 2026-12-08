@@ -1,9 +1,10 @@
 ### Hey, I'm Safi Ur Rehman 👋
 
-Full-Stack & AI Automation Developer building clean web platforms, backend APIs, and automated workflows—currently expanding into **Cybersecurity**.
+**AI-First Full-Stack Builder & Aspiring Cybersecurity Professional** — shipping web apps and automation workflows at high speed while building a career in **Application Security (AppSec)** and **SOC Defense**.
 
-- 💻 **What I Build:** Full-stack web applications (`Next.js`, `FastAPI`), custom API integrations, and `Python` & `n8n` automation pipelines
-- 🛡️ **Current Focus:** Application Security (AppSec), Cloud Security, and SOC fundamentals
+- 🛡️ **Cybersecurity Path:** Actively training in **Application Security**, **Cloud Security**, **Penetration Testing**, and **SOC Fundamentals**—building toward a professional cybersecurity career
+- 🤖 **AI-Native Engineering (Vibe Coding):** Leveraging AI-assisted workflows (`Claude`, `Cursor`/`VS Code`, local LLMs) to architect, ship, and automate full-stack apps and `n8n` pipelines 10x faster
+- 💻 **Core Stack:** `Next.js`, `Python`, `FastAPI`, `n8n` automation, and custom API integrations
 - 🎓 **Education & Leadership:** 3-Year Advanced Diploma in Software Engineering (Aptech) • Class 10 Science & Student Council VP at Allied School
 - 🌐 **Portfolio:** [safiurrahman.pro](https://safiurrahman.pro)
 - 🔗 **All Links:** [linktr.ee/safiurrehman.pro](https://linktr.ee/safiurrehman.pro)
@@ -12,6 +13,16 @@ Full-Stack & AI Automation Developer building clean web platforms, backend APIs,
 [![Portfolio](https://img.shields.io/badge/Portfolio-safiurrahman.pro-141414?style=for-the-badge&logo=vercel&logoColor=white)](https://safiurrahman.pro)
 [![Linktree](https://img.shields.io/badge/Linktree-All_Links-141414?style=for-the-badge&logo=linktree&logoColor=43E55E)](https://linktr.ee/safiurrehman.pro)
 [![Email](https://img.shields.io/badge/Email-safiurrahman.pro@gmail.com-141414?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:safiurrahman.pro@gmail.com)
+
+---
+
+### 🛡️ Cybersecurity & AI-Assisted Workflow
+
+| Focus Area | What I'm Doing |
+| :--- | :--- |
+| **Cybersecurity Career Track** | Learning AppSec hardening, vulnerability analysis, cloud security, and SOC log/threat fundamentals |
+| **AI-Native / Vibe Coding** | Using AI coding agents & prompt-driven engineering to rapidly prototype, debug, and deploy full-stack systems |
+| **Workflow Automation** | Designing end-to-end automated pipelines with `Python`, `n8n`, and AI model integrations |
 
 ---
 
@@ -26,7 +37,7 @@ Full-Stack & AI Automation Developer building clean web platforms, backend APIs,
 ![CSS3](https://img.shields.io/badge/CSS3-141414?style=for-the-badge&logo=css3&logoColor=1572B6)
 ![SQL](https://img.shields.io/badge/SQL-141414?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 
-**Automation & Developer Tools**  
+**AI, Automation & Tools**  
 ![n8n](https://img.shields.io/badge/n8n-141414?style=for-the-badge&logo=n8n&logoColor=EA4B71)
 ![Git](https://img.shields.io/badge/Git-141414?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-141414?style=for-the-badge&logo=github&logoColor=white)
@@ -38,5 +49,5 @@ Full-Stack & AI Automation Developer building clean web platforms, backend APIs,
 
 | Project | Overview | Tech Stack |
 | :--- | :--- | :--- |
-| **[Zaib'sMark](https://zaibsmark.com)** | Production web platform engineered with clean UI/UX and modern frontend architecture | `Next.js` `JavaScript` `CSS` |
-| **[safiurrahman.pro](https://safiurrahman.pro)** | Personal developer portfolio showcasing full-stack & automation engineering | `Next.js` `UI/UX` `Responsive Web` |
+| **[Zaib'sMark](https://zaibsmark.com)** | Production web platform built with clean UI/UX and modern frontend architecture | `Next.js` `JavaScript` `CSS` |
+| **[safiurrahman.pro](https://safiurrahman.pro)** | Personal portfolio showcasing AI-accelerated full-stack & automation engineering | `Next.js` `UI/UX` `Responsive Web` |
